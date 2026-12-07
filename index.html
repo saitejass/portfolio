@@ -1,124 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./per.css">
-    <title></title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Sai Tejas S, robotics hardware engineer in Bengaluru. Drone docking, construction robotics, and hands-on automation.">
+  <meta name="theme-color" content="#131613">
+  <title>Sai Tejas S | Robotics Hardware Engineer</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
-    <div class="bar">
-        <ul>
-            <li><p id="logo">Sai Tejas S</p></li>
-            <li>
-                <ul>
-                    <li><a href="#home" class="navlink">HOME</a></li>
-                    <li><a href="#bio" class="navlink">BIO</a></li>
-                    <li><a href="#port" class="navlink">PORTFOLIO</a></li>
-                    <li><a href="#skills" class="navlink">SKILLS</a></li>
-                    <li><a href="#contact" class="button">CONTACT</a></li>
-                </ul>
-            </li>
-        </ul>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a href="#top" class="wordmark"><span class="mark" aria-hidden="true">ST</span><span>Sai Tejas S</span></a>
+      <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+      <a class="header-contact" href="#contact">Connect</a>
     </div>
-    <div id="home" >
-        <h1> Callsign : TEJAS </h1>
-    </div>
-    <div id="bio">
-        <img src="./profimg.jpg"  class="img1">
-        <article>
-        <h1>Sai Tejas S</h1>
-        <br>
-    <p>
-        I'm an student who will find and learn things which are intresting .I
-        keep my self up to date and get to know whats happening around
-        me and the world .I'm the guy who can lead , learn , teach and a
-        good team player.
-    </P><br><br>
-            <a href="resumesai.pdf" target="_blank" class="link-button" download>Download My Resume</a>               
-        </article>
-
-    </div>
-    <div id="port">
-        <h2>PortFolio</h2>
-        <p id="top">Some of my works</p>
-        <hr>
-        <div class="projects">
-            <article>
-               
-                <h4>Robot Programming</h4>
-                <p>
-                    programming RV 8CRL robot for various applications 
-                </p>            
-            </article>
-            <article>
-                
-                <h4>Designing drone using 3D exoerience</h4>
-                <p>
-                    Designing drone using 3D exoerience
-</p>            
-            </article>
-            <article>
-               
-                <h4>Drone that catches drone </h4>
-                <p>
-                    a drone with a mesh gun to arrest the flying drone</p>            
-            </article>
-
-
+  </header>
+  <main id="main">
+    <section id="top" class="frame hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal"></span> Bengaluru, India</p>
+        <h1 id="hero-title">Robotics<br>hardware<br><em>engineer.</em></h1>
+        <p class="intro">I’m Sai Tejas S. I lead hardware development for autonomous drone docking at Vecros, with a background in construction robotics and industrial automation.</p>
+        <a class="button primary" href="#work">Explore my work</a>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-art" role="img" aria-label="Illustration of a quadrotor above a docking platform"><canvas data-drawing="drone" width="960" height="760" aria-hidden="true"></canvas></div>
+        <figcaption><span>Autonomous drone docking</span><span>Concept illustration</span></figcaption>
+      </figure>
+    </section>
+    <section id="work" class="work section" aria-labelledby="work-title">
+      <div class="frame">
+        <p class="eyebrow">Portfolio</p>
+        <h2 id="work-title">Selected work</h2>
+        <div class="work-controls" aria-label="Filter projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All work</button>
+          <button type="button" data-filter="drones" aria-pressed="false">Drones</button>
+          <button type="button" data-filter="robotics" aria-pressed="false">Robotics</button>
+          <button type="button" data-filter="prototypes" aria-pressed="false">Prototypes</button>
         </div>
-
-
-    </div>
-    <div id="skills">
-        <h3>Skills</h3>
-        <div class="skill">
-               <div class="techskill">
-                    <h4 id="tech">Tech</h4>
-                     <ul>
-                    <li>C</li>
-                    <li><progress value="70" max="100"></progress></li>
-                    <li>java</li>
-                    <li><progress value="50" max="100"></progress></li>
-                    <li>Python</li>
-                    <li><progress value="70" max="100"></progress></li>
-                    <li>HTML/CSS/JS/</li>
-                    <li><progress value="50" max="100"></progress></li>
-                    <li>Melfa Robot Programming</li>
-                    <li><progress value="80" max="100"></progress></li>
-                    <li>3D Experience / CAD</li>
-                    <li><progress value="80" max="100"></progress></li>
-                    </ul>
-
-
-                </div>
-                <div class="language">
-                     <h4>Languages</h4>
-                        <ul>
-                    <li>English</li>
-                    <li><progress value="85" max="100"></progress></li>
-                    <li>Telugu</li>
-                     <li><progress value="90" max="100"></progress></li>
-                     <li>Tamil</li>
-                     <li><progress value="85" max="100"></progress></li>
-                     <li>Kannada</li>
-                     <li><progress value="90" max="100"></progress></li>
-                     <li>Hindi</li>
-                     <li><progress value="60" max="100"></progress></li>
-                     
-                     </ul>
-                </div>
-
-         </div>
-    </div>
-    <footer id="contact">
-        <h2>Contact</h2>
-           <p><img src="user.png" alt="name">Sai Tejas S</p>
-           <p><img src="call.png" alt="mobile">+91 9108990369</p>
-           <p><img src="email.png" alt="email">sathishsaitejas2012@gmail.com</p> 
-           <p> <a href="https://www.instagram.com/saitejas_s"><img src="instagram.png"></a>
-           <a href="https://www.facebook.com/saitejass12/"><img src="facebook.png"></a>
-            <a href="https://twitter.com/saitejass6"><img src="logos.png"></a>
-            <a href="https://www.linkedin.com/in/saitejass"><img src="linkedin-logo.png"></a></p> 
+        <p id="filter-status" class="sr-only" role="status"></p>
+        <div class="projects">
+          <article class="project" data-category="drones">
+            <div class="project-art art-drone"><canvas data-drawing="drone" width="760" height="410" aria-hidden="true"></canvas></div>
+            <div class="project-copy"><p class="eyebrow">Vecros · Aerial robotics</p><h3>Autonomous drone docking</h3><p>Battery swapping and charging hardware for autonomous drone operations.</p>
+              <details><summary>Project details</summary><p>I lead docking hardware development and have contributed to hardware for indoor inspection and warehouse-auditing drones and their docks.</p><ul class="tags"><li>Docking</li><li>Battery swapping</li><li>Charging</li></ul></details>
+            </div>
+          </article>
+          <article class="project" data-category="robotics">
+            <div class="project-art art-print"><canvas data-drawing="print" width="760" height="410" aria-hidden="true"></canvas></div>
+            <div class="project-copy"><p class="eyebrow">Kelvin6k · Additive manufacturing</p><h3>Construction 3D printing</h3><p>Large-scale robotic printers for construction, from structural design to system integration.</p>
+              <details><summary>Project details</summary><p>I worked on structural design, motor and driver integration, wiring and software. I contributed to Greater Chennai Corporation bus stop projects and to the company’s appearance on Shark Tank India Season 5.</p><ul class="tags"><li>Mechanical design</li><li>System integration</li><li>Prototyping</li></ul></details>
+            </div>
+          </article>
+          <article class="project" data-category="robotics">
+            <div class="project-art art-arm"><canvas data-drawing="arm" width="760" height="410" aria-hidden="true"></canvas></div>
+            <div class="project-copy"><p class="eyebrow">Independent work · Automation</p><h3>Industrial robot simulation</h3><p>Factory automation in RoboDK and hands-on industrial robot programming.</p>
+              <details><summary>Project details</summary><p>I completed a freelance factory automation project using RoboDK. I also trained nearly 300 students on the Mitsubishi RV-8CRL using MELFA BASIC VI and RoboDK.</p><ul class="tags"><li>RoboDK</li><li>MELFA BASIC VI</li><li>Industrial robotics</li></ul></details>
+            </div>
+          </article>
+          <article class="project" data-category="prototypes">
+            <div class="project-art art-grip"><canvas data-drawing="grip" width="760" height="410" aria-hidden="true"></canvas></div>
+            <div class="project-copy"><p class="eyebrow">Academic project · Mechanisms</p><h3>Soft harvesting gripper</h3><p>A gripper concept combining flexible TPU fingers and vacuum assistance for vegetable harvesting.</p>
+              <details><summary>Project details</summary><p>I designed the gripper as part of a selective harvesting project. The mechanical concept pairs compliant fingers with a central suction cup.</p><ul class="tags"><li>TPU</li><li>End-effector design</li><li>CAD</li></ul></details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="experience" class="frame section experience" aria-labelledby="experience-title">
+      <div><p class="eyebrow">Career</p><h2 id="experience-title">Experience</h2></div>
+      <div class="roles">
+        <article class="role"><p class="eyebrow">Dec 2025 – Present · Bengaluru</p><h3>Robotics Hardware Engineer (Lead)</h3><p class="org">Vecros Technologies</p><p>Leading hardware development for battery swapping and charging in autonomous drone docks. Contributing to hardware for indoor inspection and warehouse auditing.</p></article>
+        <article class="role"><p class="eyebrow">Dec 2024 – Dec 2025 · Chennai</p><h3>R&amp;D Robotics Associate</h3><p class="org">Kelvin6k Technologies</p><p>Progressed from intern to R&amp;D associate. Built large-scale construction robots, updated existing systems, and helped take robotic printing from the workshop to construction sites.</p></article>
+      </div>
+    </section>
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="frame about-inner">
+        <div><p class="eyebrow">About</p><h2 id="about-title">From CAD to<br>working hardware.</h2><p>I work across mechanical design, prototyping, wiring, and robot programming. I earned a BE in Computer Science and Engineering with a specialization in AI and Robotics from Sathyabama Institute of Science and Technology.</p></div>
+        <div class="toolkit"><h3>Engineering toolkit</h3><dl>
+          <div><dt>CAD &amp; prototyping</dt><dd>SolidWorks, CATIA, Fusion, additive manufacturing</dd></div>
+          <div><dt>Robot programming &amp; simulation</dt><dd>RoboDK, ABB RobotStudio, RT Toolbox, MELFA BASIC VI</dd></div>
+          <div><dt>Software</dt><dd>Python, C++, ROS fundamentals</dd></div>
+        </dl></div>
+      </div>
+    </section>
+    <section id="contact" class="frame section contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s connect.</h2><p>Find my code and projects on GitHub.</p></div>
+      <a class="button primary" href="https://github.com/saitejass">GitHub profile</a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="frame"><span>Sai Tejas S</span><a href="#top">Back to top</a></div></footer>
 </body>
 </html>
